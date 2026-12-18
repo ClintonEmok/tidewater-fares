@@ -2,7 +2,7 @@ name: CI_Clinton
 on:
   pull_request:
   push:
-    branches: [main]
+    branches: [main, ci/deploy-test]
 permissions:
   contents: read
 jobs:
